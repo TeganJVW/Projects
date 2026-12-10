@@ -1,0 +1,161 @@
+PrimaVista Testing Guide
+Login Tests
+	Non-existent account
+	*Note, not inputting any information and attempting to log-in falls under this test case*
+	Action:  Attempt to log-in using a username that does not exist in our database.
+	Expected Result: An error message will appear indicating this.
+	
+	Incorrect password
+	Action: Attempt to log-in using a username that exists but the password does not match what the database is expecting.
+        Expected Result: An error message will appear indicating this.
+        
+	Correct password
+        Action: Attempt to log-in using a username that exists and the password matches what the database is expecting.
+        Expected Result: The log-in page will disappear and the screen will change to display the main menu.
+	
+	Choose to exit the application
+	Action: Click the exit button in the top left corner.
+	Expected Result: The application will close.
+
+Account Creation Tests
+	Creating an account with all fields empty
+	*Note: one field, two fields, three fields, or all being empty are included in this test.
+        Action: Click continue without inputting anything in the text fields.
+	Expected Result: An error message will appear indicating the fields must be filled
+
+	Creating an account with a username that already exists
+	Action: Input a username that already exists in the database in the appropriate box.
+	Expected Result: An error message will appear indicating this.
+
+	Creating an account with an email that already exists
+	Action: Input an email that already exists in the database in the appropriate box.
+	Expected Result: An error message will appear indicating this.
+
+	Creating a new account with a new username
+        Action: Input a username that does not already exist in the database in the appropriate box.
+        Expected Result: The create account page will disappear and we will instead be shown a screen offering for us to take a placement test.
+	
+	Choose to exit the application
+	Action: Click the exit button in the top left corner.
+	Expected Result: The application will close.
+
+Placement Test Tests
+	Opting out of a placement test
+        Action: When offered a placement test after creating an account click on the ‘No’ option.
+	Expected Result: The screen will change to display the main menu with only level 1 unlocked and rank set to Beginner.
+        
+	Opt-in to a placement test
+	Action: When offered a placement test after creating an account click on the ‘Yes’ option.
+	Expected Result: The screen will change to display the first question of the placement test.
+
+	Taking a placement test
+	Action: Select a response for the question displayed.
+	Expected Result: The current question will disappear with no feedback and a new question will appear in its place.
+
+	Ran out of time on a question during the test
+	Action: Take too long to respond to the question (15 seconds)
+	Expected Result: The quiz will end with an option to retry or go to the main menu, rank and maximum level will not change.
+	
+	Choose to retry after running out of time
+	Action: Click the retry button after time is up.
+	Expected Result: The placement test beginning screen will appear, with options to take it or not.
+	
+	Choose to go to the main menu after running out of time
+	Action: Click the main menu button after time is up.
+	Expected Result: Your screen will change to the main menu.
+
+	Feedback from placement test
+	Action: Completed a placement test
+	Expected Result: A screen will appear indicating that the test is over and telling the user what levels are unlocked for them.
+
+Choosing a Level Tests
+	Locked Levels
+	Action: Click on a level that is locked.
+	Expected Result: Nothing will happen.
+
+	Unlocked Levels
+	Action: Click on a level that is unlocked.
+	Expected Result: The screen will change to display information about the level selected.
+
+Playing a Level With a MIDI Keyboard Attached Tests
+	Hit incorrect note(s) on the MIDI keyboard
+	Action: Hit key(s) on the MIDI keyboard that are not the answer to the question.
+	Expected Result: The incorrect note(s) that the user hit will appear in red on the staff, the piano on screen will also highlight the incorrect key(s) in red. The correct note(s) will be in green on the staff, and the correct key(s) will be displayed in green on the on-screen piano. The user will not receive a point for the question.
+
+	Hit correct note(s) on the MIDI keyboard
+	Action: Hit key(s) on the MIDI keyboard that are the correct answer to the question.
+	Expected Result: The correct note(s) will be in green on the staff, and the correct key(s) will be displayed in green on the on-screen piano. The user will receive a point for the question.
+	
+	Hit one correct note and one incorrect note on the MIDI keyboard (multi-note levels)
+	Action: Hit one key that is correct and one key that is incorrect on the MIDI keyboard.
+	Expected Result: The incorrect note that the user hit will appear in red on the staff, the piano on screen will also highlight the incorrect key in red. The correct note will be in green on the staff, and the correct key will be displayed in green on the on-screen piano. The user will receive no points for the question.
+
+	Finish a level with a passing score
+	Action: Complete a level after having correctly answered at least the amount of questions required to pass (60% accuracy).
+	Expected Result: A feedback screen appears telling the user their score of how many they got correct out of the total number of questions, how many points earned, and their accuracy for the level. Their maximum level will update (if they are level 4 they will remain at level 4 as we have only 4 levels). This screen presents the user with the option to continue to the next level or return to the main menu.
+
+	Finish the level with a non-passing score
+	Action: Complete a level after having correctly answered less than the amount of questions required to pass (less than 60%).
+	Expected Result: A feedback screen appears telling the user their score of how many they got correct out of the total number of questions, how many points earned, and their accuracy for the level. Their maximum level will not update. They are presented with the option to return to the main menu or retry the level.
+
+Playing a Level Without a MIDI Keyboard Attached Tests
+	Hit incorrect note(s) on the displayed keyboard
+	Action: Click key(s) on the displayed keyboard that are not the answer to the question. 
+	Expected Result: The key(s) selected are highlighted on the displayed keyboard in red and the incorrect note(s) that the user hit will appear in red on the staff. The correct note(s) will be in green on the staff, and the correct key(s) will be displayed in green on the on-screen piano. The user will not receive a point for the question.
+
+	Hit correct note(s) on the displayed keyboard
+	Action: Click key(s) on the displayed keyboard that are the correct answer to the question.
+	Expected Result: The key(s) selected are highlighted in green on the displayed keyboard and the notes displayed in the question turn green. The user will receive a point for the question.
+
+	Hit one correct note and one incorrect note on the MIDI keyboard (multinote levels)
+	Action: Click one key that is correct and one key that is incorrect on the displayed keyboard.
+	Expected Result: The incorrect note will appear in red on the staff, and the key pressed will be displayed in red on the on-screen piano. The correct note will be in green on the staff, and the correct key will be displayed in green on the on-screen piano. The user will not receive a point for the question.
+
+Navigating Between Tabs Tests
+	Select a tab you are not currently on
+	Action: Click on a navigation button for a tab that you are not currently on.
+	Expected Result: The current display will change to show the screen associated with the tab selected.
+
+	Select the placement test icon
+	Action: Click on a navigation button for the placement test.
+	Expected Result: The beginning screen for the placement test will appear, with the option to begin or not.
+
+	Select the profile page icon
+	Action: Click on a navigation button for the profile page.
+	Expected Result: The current display will change to the user’s profile page.
+
+	Select the logout icon
+	Action: Click on a navigation button for logging out.
+	Expected Result: The application will close.
+
+	Select a tab you are currently on
+	Action: Click on the navigation button for the tab you are currently on.
+	Expected Result: Nothing should change.
+
+Mute Tests
+	Click on the mute button when currently muted
+	Action: Click on the mute button when the sound is already muted.
+	Expected Result: The sound will be unmuted, the icon will change to an unmuted icon.
+	
+	Click on the mute button when currently unmuted
+	Action: Click on the mute button when the sound is on.
+	Expected Result: The sound will now be muted, the icon will change to a muted icon.
+
+Profile Page Tests
+	Select the profile page icon
+	Action: Click on a navigation button for the profile page.
+	Expected Result: Nothing should happen.
+
+	Select the placement test icon
+	Action: Click on a navigation button for the placement test.
+	Expected Result: The beginning screen for the placement test will appear, with the option to begin or not.
+
+	Select the logout icon
+	Action: Click on a navigation button for logging out.
+	Expected Result: The application will close.
+
+	Select the home icon
+	Action: Click on a navigation button for the main menu.
+	Expected Result: The screen will change to show the main menu.
+
+
