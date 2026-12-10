@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="407.0" prefWidth="740.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.LoginController">
+   <children>
+      <ImageView fx:id="background" fitHeight="452.0" fitWidth="740.0" pickOnBounds="true">
+         <image>
+            <Image url="/images/LogIn.JPEG" />
+         </image>
+      </ImageView>
+      <TextField fx:id="name" layoutX="640.0" layoutY="370.0" promptText="Name" />
+      <ImageView fitHeight="300.0" fitWidth="400.0" layoutX="520.0" layoutY="100.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="/images/PrimaVistaLogo.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="signIn" layoutX="635.0" layoutY="555.0" mnemonicParsing="false" onAction="#showLogin" style="-fx-background-color: transparent;" text="I already have an account" underline="true">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="continueButton" layoutX="660.0" layoutY="520.0" mnemonicParsing="false" onAction="#createAccount" prefHeight="30.0" prefWidth="115.0" style="-fx-background-color: Orange; -fx-background-radius: 20;" text="Continue" />
+      <PasswordField fx:id="password" layoutX="640.0" layoutY="475.0" promptText="Password" />
+      <TextField fx:id="username" layoutX="640.0" layoutY="440.0" promptText="Username" />
+      <TextField fx:id="email" layoutX="640.0" layoutY="405.0" promptText="Email" />
+      <Label layoutX="610.0" layoutY="19.0" text="CREATE AN ACCOUNT:" textAlignment="CENTER">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="errorMessage" layoutX="640.0" layoutY="500.0" prefHeight="16.0" maxWidth="Infinity" textAlignment="CENTER" textFill="#ee0707">
+         <font>
+            <Font name="Arial Italic" size="13.0" />
+         </font>
+      </Label>
+      <Button fx:id="quit" layoutX="5.0" layoutY="30.0" mnemonicParsing="false" onAction="#exit" prefHeight="14.0" prefWidth="80.0" style="-fx-background-radius: 15; -fx-background-color: Orange; -fx-border-color: transparent; -fx-border-width: 3; -fx-border-radius: 20;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="18.0" />
+         </font>
+         <graphic>
+            <Label fx:id="exit" text="Exit">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="18.0" />
+               </font>
+            </Label>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

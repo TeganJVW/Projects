@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="PlacementQuestion" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="337.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.LevelController">
+   <children>
+      <ImageView fx:id="background" fitHeight="400.0" fitWidth="600.0" pickOnBounds="true">
+         <image>
+            <Image url="/images/PrimaVista-PaperPrototype-2.JPEG" />
+         </image>
+      </ImageView>
+      <Button fx:id="YesPlacement" layoutX="568.0" layoutY="730.0" onAction="#takePlacement" mnemonicParsing="false" prefHeight="50.0" prefWidth="135.0" style="-fx-background-color: Orange; -fx-background-radius: 20;" >
+         <graphic>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Yes" wrappingWidth="50.759765625">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="20.0" />
+               </font>
+            </Text>
+         </graphic>
+      </Button>
+      <Button fx:id="NoPlacement" layoutX="756.0" layoutY="730.0" onAction="#backToMenu" mnemonicParsing="false" prefHeight="50.0" prefWidth="135.0" style="-fx-background-color: Orange; -fx-background-radius: 20;" >
+         <graphic>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="No" wrappingWidth="28.759765625">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="20.0" />
+               </font>
+            </Text>
+         </graphic>
+      </Button>
+      <Text layoutX="450.0" layoutY="150.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Would you like to take a sight-reading placement test?" textAlignment="CENTER" wrappingWidth="600">
+         <font>
+            <Font name="Impact" size="45.0" />
+         </font>
+      </Text>
+      <Text layoutX="497.0" layoutY="388.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Taking a placement test will help us gauge your skill level, allowing you to skip earlier levels unfit for your talent!" textAlignment="CENTER" wrappingWidth="500">
+         <font>
+            <Font name="Helvetica" size="25.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

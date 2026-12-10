@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TextField?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="437.0" prefWidth="778.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.LoginController">
+   <children>
+      <ImageView fx:id="background" fitHeight="438.0" fitWidth="778.0" layoutX="135.0" layoutY="126.0" pickOnBounds="true" style="-fx-background-radius: 30;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="/images/LogIn.JPEG" /> 
+         </image>
+      </ImageView>
+      <ImageView fx:id="logo" fitHeight="300.0" fitWidth="400.0" layoutX="450.0" layoutY="100.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-radius: 30;" AnchorPane.leftAnchor="520.0" AnchorPane.rightAnchor="520.0">
+         <image>
+            <Image url="/images/PrimaVistaLogo.png" />
+         </image>
+      </ImageView>
+      <TextField fx:id="username" layoutX="640.0" layoutY="370.0"  promptText="Username"/>
+      <Button fx:id="loginButton" layoutX="670.0" layoutY="450.0" mnemonicParsing="false" onAction="#askLogin" prefHeight="31.0" prefWidth="98.0" style="-fx-background-color: Orange; -fx-background-radius: 15;" text="Login" textAlignment="CENTER" textFill="black">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </Button>
+      <PasswordField fx:id="password" layoutX="640.0" layoutY="405.0" prefHeight="26.0" prefWidth="160.0" promptText="Password" />
+      <Label layoutX="650.0" layoutY="485.0" text="Don't have an account?" textAlignment="CENTER">
+         <font>
+            <Font name="Arial Italic" size="13.0" />
+         </font>
+      </Label>
+      <Button fx:id="signUp" layoutX="625.0" layoutY="500.0" minHeight="16.0" mnemonicParsing="false" onAction="#showCreateAccount" prefHeight="31.0" prefWidth="186.0" style="-fx-background-color: transparent;" text="Sign up for Prima Vista" textAlignment="CENTER" underline="true">
+         <font>
+            <Font name="Avenir Next Condensed Medium" size="10.0" />
+         </font>
+      </Button>
+      <Label layoutX="680.0" layoutY="19.0" text="SIGN IN:" AnchorPane.topAnchor="19.0">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="errorMessage" layoutX="640.0" layoutY="430.0" prefHeight="16.0" maxWidth="Infinity" textAlignment="CENTER" textFill="#ee0707">
+         <font>
+            <Font name="Arial Italic" size="13.0" />
+         </font>
+      </Label>
+      <Button fx:id="quit" layoutX="5.0" layoutY="30.0" mnemonicParsing="false" onAction="#exit" prefHeight="14.0" prefWidth="80.0" style="-fx-background-radius: 15; -fx-background-color: Orange; -fx-border-color: transparent; -fx-border-width: 3; -fx-border-radius: 20;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="18.0" />
+         </font>
+         <graphic>
+            <Label fx:id="exit" text="Exit">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="18.0" />
+               </font>
+            </Label>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>

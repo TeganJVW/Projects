@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Group?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="mainMenuPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="506.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.MainMenuController">
+   <children>
+      <ImageView fx:id="background" fitHeight="571.0" fitWidth="900.0">
+         <image>
+            <Image url="/images/MainMenu.jpeg" />
+         </image>
+      </ImageView>
+      <Group layoutX="450" layoutY="320">
+         <children>
+            <Button fx:id="levelTwo" layoutX="-30.0" layoutY="22.0" mnemonicParsing="false" onAction="#levelSelect" prefHeight="130.0" prefWidth="130.0" style="-fx-background-radius: 150; -fx-border-color: black; -fx-border-radius: 150; -fx-background-color: White; -fx-border-width: 3;">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="14.0" />
+               </font>
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="2" wrappingWidth="28.759765625">
+                     <font>
+                        <Font name="Corsiva Hebrew Bold" size="62.0" />
+                     </font>
+                  </Text>
+               </graphic>
+            </Button>
+         </children>
+      </Group>
+      <Group layoutX="730.0" layoutY="455.0">
+         <children>
+            <Button fx:id="levelThree" layoutX="3.0" layoutY="-18.0" mnemonicParsing="false" onAction="#levelSelect" prefHeight="130.0" prefWidth="130.0" style="-fx-background-radius: 150; -fx-border-color: black; -fx-background-color: White; -fx-border-radius: 150; -fx-border-width: 3;">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="3" wrappingWidth="28.759765625">
+                     <font>
+                        <Font name="Corsiva Hebrew Bold" size="62.0" />
+                     </font>
+                  </Text>
+               </graphic>
+            </Button>
+         </children>
+      </Group>
+      <Group layoutX="615.0" layoutY="158.0" />
+      <Label fx:id="points" layoutX="7.0" layoutY="559.0" prefHeight="35.0" prefWidth="202.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="0.0">
+         <font>
+            <Font name="Constantia Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label fx:id="rank" layoutX="663.0" layoutY="471.0" prefHeight="35.0" prefWidth="237.0" AnchorPane.bottomAnchor="30.0" AnchorPane.rightAnchor="0.0">
+         <font>
+            <Font name="Constantia Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label fx:id="streak" layoutX="701.0" layoutY="-5.0" prefHeight="35.0" prefWidth="216.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="30.0">
+         <font>
+            <Font name="Constantia Bold" size="30.0" />
+         </font>
+      </Label>
+      <Group layoutX="225.0" layoutY="535.0">
+         <children>
+            <Button fx:id="levelOne" layoutX="-85.0" layoutY="34.0" minWidth="130.0" mnemonicParsing="false" onAction="#levelSelect" prefHeight="130.0" prefWidth="130.0" style="-fx-background-radius: 150; -fx-background-color: White; -fx-border-color: orange; -fx-border-radius: 150; -fx-border-width: 3;">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="14.0" />
+               </font>
+               <graphic>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="1" wrappingWidth="28.759765625">
+                     <font>
+                        <Font name="Corsiva Hebrew Bold" size="62.0" />
+                     </font>
+                  </Text>
+               </graphic>
+            </Button>
+         </children>
+      </Group>
+      <Button fx:id="placementTest" layoutX="1.0" layoutY="7.0" mnemonicParsing="false" onAction="#takePlacement" prefHeight="107.0" prefWidth="107.0" style="-fx-background-radius: 100; -fx-border-color: Transparent; -fx-border-radius: 100; -fx-background-color: Transparent; -fx-border-width: 3;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="14.0" />
+         </font>
+         <graphic>
+            <ImageView fx:id="imageViewPlacement" fitHeight="106.0" fitWidth="105.0" preserveRatio="true">
+               <image>
+                  <Image url="/images/TrebleClef.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="user" layoutX="80.0" layoutY="10.0" mnemonicParsing="false" onAction="#profile" prefHeight="57.0" prefWidth="57.0" style="-fx-background-radius: 100; -fx-border-color: Transparent; -fx-border-radius: 100; -fx-background-color: Transparent; -fx-border-width: 3;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="14.0" />
+         </font>
+         <graphic>
+            <ImageView fx:id="imageViewUser" fitHeight="80.0" fitWidth="78.0" preserveRatio="true">
+               <image>
+                  <Image url="/images/userImage.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="home" layoutX="165.0" layoutY="10.0" mnemonicParsing="false" onAction="#home" prefHeight="57.0" prefWidth="57.0" style="-fx-background-radius: 100; -fx-border-color: orange; -fx-border-radius: 100; -fx-background-color: Transparent; -fx-border-width: 3;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="14.0" />
+         </font>
+         <graphic>
+            <ImageView fx:id="imageViewHome" fitHeight="76.0" fitWidth="74.0" preserveRatio="true">
+               <image>
+                  <Image url="/images/MainMenuHouseImage.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="logout" layoutX="283.0" layoutY="28.0" mnemonicParsing="false" onAction="#logout" prefHeight="46.0" prefWidth="118.0" style="-fx-background-radius: 15; -fx-background-color: transparent; -fx-border-color: black; -fx-border-width: 3; -fx-border-radius: 20;">
+         <font>
+            <Font name="Corsiva Hebrew Bold" size="23.0" />
+         </font>
+         <graphic>
+            <Label fx:id="exit" text="Logout">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="23.0" />
+               </font>
+            </Label>
+         </graphic>
+      </Button>
+      <Button fx:id="levelFour" layoutX="1019.0" layoutY="179.0" mnemonicParsing="false" onAction="#levelSelect" prefHeight="130.0" prefWidth="130.0" style="-fx-background-radius: 150; -fx-border-color: black; -fx-background-color: white; -fx-border-radius: 150; -fx-border-width: 3;">
+         <font>
+            <Font size="14.0" />
+         </font>
+         <graphic>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="4" wrappingWidth="28.759765625">
+               <font>
+                  <Font name="Corsiva Hebrew Bold" size="62.0" />
+               </font>
+            </Text>
+         </graphic>
+      </Button>
+   </children>
+</AnchorPane>
